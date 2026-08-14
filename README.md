@@ -66,36 +66,17 @@ ETL-local/
 
 ## Data Pipeline
 
-Raw CSV Files
-     |
-     v
-Source Verification
-     |
-     v
-File Partitioning
-     |
-     v
-Data Cleaning & Validation
-     |
-     +-------------> Rejected Records
-     |
-     v
-Staged Data
-     |
-     v
-Transformations & Joins
-     |
-     v
-Analytical Tables
-     |
-     v
-SQLite Warehouse
-     |
-     v
-Incremental ETL
-     |
-     v
-Google Cloud Storage
-     |
-     v
-BigQuery
+```mermaid
+flowchart TD
+    A[Raw CSV Files] --> B[Source Verification]
+    B --> C[File Partitioning]
+    C --> D[Data Cleaning & Validation]
+    D --> E[Staged Data]
+    D --> F[Rejected Records]
+    E --> G[Transformations & Joins]
+    G --> H[Analytical Tables]
+    H --> I[SQLite Warehouse]
+    I --> J[Incremental ETL]
+    J --> K[Google Cloud Storage]
+    K --> L[BigQuery]
+```
