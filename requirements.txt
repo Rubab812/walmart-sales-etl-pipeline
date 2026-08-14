@@ -1,0 +1,12 @@
+pandas
+python-dotenv
+pytest
+sqlalchemy
+google-cloud-storage
+google-cloud-bigquery
+google-cloud-bigquery-storage
+google-cloud-pubsub
+google-cloud-secret-manager
+db-dtypes
+pyarrow
+apache-beam[gcp]
